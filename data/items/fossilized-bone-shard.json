@@ -11,5 +11,7 @@
   "description": "A fossilized bone fragment sometimes found after defeating Geovishaps.\nGeovishaps all dream of growing into great dragons one day. They see these fossils as dragon bones and greatly cherish them, perhaps because they too hope to attain the dragons' longevity and power.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/fossilized-bone-shard.webp"
+  }
 }

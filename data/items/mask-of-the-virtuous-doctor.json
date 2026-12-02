@@ -11,5 +11,7 @@
   "description": "A mask found in the heretical testing grounds after defeating the false god that usurped the moon.\nMedicine is meant to cure the ailments of the flesh, yet mortal physicians turn a blind eye to the true causes of death. In the hands of a wise healer, the frail human body escapes the bounds of birth, aging, sickness, and death, revealing strength that defies common sense.",
   "releaseVersion": "Luna IV",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "weekly-boss-drops/mask-of-the-virtuous-doctor.webp"
+  }
 }

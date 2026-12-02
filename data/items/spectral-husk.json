@@ -11,5 +11,7 @@
   "description": "An energy core that allows the Specters to float. It contains a small amount of elemental energy.\nMost of the rest has already dispersed.",
   "releaseVersion": "2.1",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/spectral-husk.webp"
+  }
 }

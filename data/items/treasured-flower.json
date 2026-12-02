@@ -11,5 +11,7 @@
   "description": "A wild flower that a Hilichurl Rogue treasured, bereft of any special qualities.\nFlowers can be used as gifts or offerings to express one's feelings in many cultures.",
   "releaseVersion": "3.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/treasured-flower.webp"
+  }
 }

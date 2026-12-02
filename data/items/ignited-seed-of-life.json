@@ -11,5 +11,7 @@
   "description": "A condensed pile of burning matter obtained from the body of a defeated Avatar of Lava.\nIt emits a slight heat.\nAttempting to stop a stone pile of this size from incessantly burning away would be a hard task indeed. It is said that this is some primordial form of life.",
   "releaseVersion": "5.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/ignited-seed-of-life.webp"
+  }
 }

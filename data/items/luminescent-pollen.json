@@ -11,5 +11,7 @@
   "description": "A small parcel of luminescent Fungal Spore powder, a common medical ingredient in the land of rainforests. Merchants usually sell them in paper packets.",
   "releaseVersion": "2.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/luminescent-pollen.webp"
+  }
 }

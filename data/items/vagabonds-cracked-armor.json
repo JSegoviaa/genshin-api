@@ -11,5 +11,7 @@
   "description": "An ancient piece of Snegovik armor with cracks all over it.\nArmor forged in the old days was never built to last this long. The cracks that have appeared over time have merely been masked by the Snegovik's steadily advancing mastery of Prime Ice technology. Like the cracks across this armor's surface, the oath to safeguard and protect reveals its fragility the instant its keeper is gone.",
   "releaseVersion": "7.1",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "normal-boss-drops/vagabonds-cracked-armor.webp"
+  }
 }

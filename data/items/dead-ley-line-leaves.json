@@ -11,5 +11,7 @@
   "description": "A twig from deep within the earth. Though it is far from where it once lay, its leaves still pulsate with energy.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/dead-ley-line-leaves.webp"
+  }
 }

@@ -11,5 +11,7 @@
   "description": "A chunk of shell carved from a Furnace Shell Mountain Weasel's back after its defeat.\nWhere it once blazed brightly, this piece has long since gone cold. The fire-like luster it once held is no more.",
   "releaseVersion": "5.5",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/cold-cracked-shellshard.webp"
+  }
 }

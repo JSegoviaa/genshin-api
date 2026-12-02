@@ -11,5 +11,7 @@
   "description": "Comes from a now-inactive ancient Ruin Drake.\nThe dragons were once the most primitive and ancient bodily form of the supreme elements until they were defeated, conquered, or assimilated.",
   "releaseVersion": "3.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/chaos-module.webp"
+  }
 }

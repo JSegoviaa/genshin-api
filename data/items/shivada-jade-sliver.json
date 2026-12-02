@@ -11,5 +11,7 @@
   "description": "Character Ascension Material.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "boss-drops/shivada-jade-sliver.webp"
+  }
 }

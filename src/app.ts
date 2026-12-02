@@ -20,13 +20,14 @@ export interface Env {
   IMAGES_BASE_URL: string;
   DB?: D1Database;
   TURNSTILE_SECRET_KEY?: string;
+  TURNSTILE_DISABLED?: string;
 }
 
 type AppEnv = { Bindings: Env; Variables: { apiKeyHash: string } };
 
 export interface AppOptions {
   apiKeys?: (env: Env) => ApiKeyStore;
-  humanVerifier?: (env: Env) => HumanVerifier;
+  humanVerifier?: (env: Env) => HumanVerifier | null;
 }
 
 export const API_PREFIX = "/api/v1";
@@ -222,14 +223,15 @@ export function createApp(data: Partial<Dataset>, options: AppOptions = {}) {
         throw badRequest(
           '"name" must be a string between 1 and 100 characters and "turnstileToken" a non-empty string',
         );
-      if (humanVerifier) {
+      const verifier = humanVerifier?.(c.env);
+      if (verifier) {
         const token = parsed.data.turnstileToken;
         if (!token)
           throw forbidden(
             'Human verification required. Generate keys from the documentation site',
           );
         const ip = c.req.header("CF-Connecting-IP") ?? null;
-        if (!(await humanVerifier(c.env).verify(token, ip)))
+        if (!(await verifier.verify(token, ip)))
           throw forbidden("Human verification failed. Please try again");
       }
       const { key, prefix } = generateApiKey();

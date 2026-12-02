@@ -11,5 +11,7 @@
   "description": "A shard obtained from the body of a defeated Avatar of Lava.\nThough it has been shattered to a great extent, on the inside, it still continues to burn. Perhaps this is a testament to the extraordinary vitality of phlogiston.",
   "releaseVersion": "5.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/ignited-stone.webp"
+  }
 }

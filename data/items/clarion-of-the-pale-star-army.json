@@ -15,5 +15,7 @@
     "thursday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/clarion-of-the-pale-star-army.webp"
+  }
 }

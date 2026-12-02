@@ -11,5 +11,7 @@
   "description": "Comes from a now-inactive ancient Ruin Drake.\nRuin Drakes can absorb Elemental Energy from the outside and store it in this component inside their \"neck.\"",
   "releaseVersion": "3.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/chaos-storage.webp"
+  }
 }

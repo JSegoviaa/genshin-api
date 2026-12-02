@@ -11,5 +11,7 @@
   "description": "A shard left by Breacher Primus.\nIt bears no resemblance to any other known form of life in the world.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/rift-core.webp"
+  }
 }

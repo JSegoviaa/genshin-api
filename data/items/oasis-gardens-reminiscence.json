@@ -15,5 +15,7 @@
     "friday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/oasis-gardens-reminiscence.webp"
+  }
 }

@@ -15,5 +15,7 @@
     "saturday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/bit-of-aerosiderite.webp"
+  }
 }

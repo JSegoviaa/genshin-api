@@ -15,5 +15,7 @@
     "thursday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/jade-branch-of-a-distant-sea.webp"
+  }
 }

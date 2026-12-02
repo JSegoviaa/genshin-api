@@ -11,5 +11,7 @@
   "description": "A resin recovered from the shattered depths of the Ley Lines after the defeat of the heretic hidden within Irminsul.\nOnce a crystal meant to bear the many beautiful memories that make up this world, it is now filled instead with delusions and malice that do not belong here.",
   "releaseVersion": "Luna VII",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "weekly-boss-drops/counterfeit-resin.webp"
+  }
 }

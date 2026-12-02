@@ -11,5 +11,7 @@
   "description": "A scroll that likely relates to some kind of magic. Exudes an inexplicable but ominous warmth.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/divining-scroll.webp"
+  }
 }

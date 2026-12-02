@@ -11,5 +11,7 @@
   "description": "A small crystal obtained from a defeated Fontemer Aberrant.\nFontemer Aberrants arise from Fontaine's sea. They are believed to be a unique life form born from the mysterious energy in the water.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/transoceanic-pearl.webp"
+  }
 }

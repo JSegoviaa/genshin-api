@@ -11,5 +11,7 @@
   "description": "Body tissue left behind by one of the Riftwolves.\nThough they are quite wondrous indeed, these hunting hounds of \"Alfisol\" are nothing of note before Durin of \"Humus.\"",
   "releaseVersion": "2.2",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/concealed-unguis.webp"
+  }
 }

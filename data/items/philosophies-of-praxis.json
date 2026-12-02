@@ -15,5 +15,7 @@
     "saturday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-mastery/philosophies-of-praxis.webp"
+  }
 }

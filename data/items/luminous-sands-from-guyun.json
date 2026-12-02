@@ -15,5 +15,7 @@
     "thursday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/luminous-sands-from-guyun.webp"
+  }
 }

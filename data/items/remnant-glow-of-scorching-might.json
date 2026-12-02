@@ -15,5 +15,7 @@
     "saturday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/remnant-glow-of-scorching-might.webp"
+  }
 }

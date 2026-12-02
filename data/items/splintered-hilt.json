@@ -11,5 +11,7 @@
   "description": "A stone hilt obtained from an ancient statue.\nThe chips and grooves speak to the brutal battles its owner once weathered.",
   "releaseVersion": "4.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/splintered-hilt.webp"
+  }
 }

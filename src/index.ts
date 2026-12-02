@@ -10,6 +10,7 @@ export default createApp(data as unknown as Dataset, {
     return new D1ApiKeyStore(env.DB);
   },
   humanVerifier: (env) => {
+    if (env.TURNSTILE_DISABLED === "true") return null;
     if (!env.TURNSTILE_SECRET_KEY)
       throw new Error("The TURNSTILE_SECRET_KEY secret is not configured");
     return new TurnstileVerifier(env.TURNSTILE_SECRET_KEY);

@@ -11,5 +11,7 @@
   "description": "Character Ascension material.\n\"Sorry...\"\n\"...to also have you shoulder the grievances of the world.\"",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "boss-drops/shivada-jade-chunk.webp"
+  }
 }

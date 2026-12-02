@@ -11,5 +11,7 @@
   "description": "A bit of crystallized ice from the Great Wolf King of the North.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "weekly-boss-drops/ring-of-boreas.webp"
+  }
 }

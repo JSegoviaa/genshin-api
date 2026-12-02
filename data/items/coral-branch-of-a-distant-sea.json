@@ -15,5 +15,7 @@
     "thursday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/coral-branch-of-a-distant-sea.webp"
+  }
 }

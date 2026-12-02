@@ -11,5 +11,7 @@
   "description": "Concentrated slime essence. When left alone, it will begin to move on its own.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/slime-concentrate.webp"
+  }
 }

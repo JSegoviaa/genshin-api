@@ -11,5 +11,7 @@
   "description": "An old component obtained from defeating a Primal Construct.\nIt is said that these machines are different from those ruin machines that come from deep within the desert, for they were not made as heralds of destruction or conquest.",
   "releaseVersion": "3.1",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/turbid-prism.webp"
+  }
 }

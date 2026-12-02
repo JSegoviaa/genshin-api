@@ -11,5 +11,7 @@
   "description": "A plate found in the mists of the Wild Hunt.\nIt was part of the armor of a Wild Hunt monster, but for some reason, it did not disappear with the mist.",
   "releaseVersion": "Luna I",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/mistshroud-plate.webp"
+  }
 }

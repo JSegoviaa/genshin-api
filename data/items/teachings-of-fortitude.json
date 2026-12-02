@@ -15,5 +15,7 @@
     "friday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-mastery/teachings-of-fortitude.webp"
+  }
 }

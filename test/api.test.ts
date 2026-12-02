@@ -189,6 +189,16 @@ describe("api keys", () => {
     expect(verified.at(-1)).toEqual({ token: "good", ip: "1.2.3.4" });
   });
 
+  it("skips human verification when the verifier is disabled", async () => {
+    const open = createApp(data, { apiKeys: () => keys, humanVerifier: () => null });
+    const res = await open.request(
+      "http://api.test/api/v1/keys",
+      { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" },
+      env,
+    );
+    expect(res.status).toBe(201);
+  });
+
   it("serves the API without keys when no key store is configured", async () => {
     const open = createApp(data);
     const res = await open.request("http://api.test/api/v1/characters", {}, env);

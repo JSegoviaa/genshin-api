@@ -102,9 +102,10 @@ npm test
 npm run typecheck
 ```
 
-Locally, `.dev.vars` and `docs/.env.development` use Cloudflare's Turnstile test keys, which always pass
-(copy `TURNSTILE_SECRET_KEY` from `.dev.vars.example`). Create a key from the docs Authentication page, or
-with `curl -X POST http://localhost:8787/api/v1/keys -d '{"turnstileToken":"test"}'`. The local D1 database lives in `.wrangler/`. New migrations go in `migrations/`
+Locally, human verification is off: `.dev.vars` sets `TURNSTILE_DISABLED=true` (copy it from
+`.dev.vars.example`) and `docs/.env.development` has no `PUBLIC_TURNSTILE_SITE_KEY`, so the docs do not
+render the Turnstile widget. Create a key from the docs Authentication page, or with
+`curl -X POST http://localhost:8787/api/v1/keys`. The local D1 database lives in `.wrangler/`. New migrations go in `migrations/`
 (`npx wrangler d1 migrations create DB <name>`) and are applied by `npm run dev` locally, and remotely
 before every deployment (by the deploy workflow and by `npm run deploy`). `npm run db:migrate` applies
 them to the production database without deploying.
@@ -238,7 +239,7 @@ The docs read `PUBLIC_API_URL` (API used in examples, "Try it" and the key gener
 
 | Command | Mode | Values |
 |---|---|---|
-| `npm run dev` / `npm run build:local` | development | `docs/.env.development` (in git): local API, local images and Turnstile test key |
+| `npm run dev` / `npm run build:local` | development | `docs/.env.development` (in git): local API, local images and no Turnstile |
 | `npm run build` | production | environment variables (set by the deploy workflow) or a git-ignored `docs/.env.production` |
 
 `IMAGES_BASE_URL` comes from `wrangler.toml` unless set. `docs/.env.production` and `docs/.env.develop`

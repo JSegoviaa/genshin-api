@@ -11,5 +11,7 @@
   "description": "A small drop of water obtained from a defeated Tainted Hydro Phantasm.\nThe life force in it has yet to ebb away.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/drop-of-tainted-water.webp"
+  }
 }

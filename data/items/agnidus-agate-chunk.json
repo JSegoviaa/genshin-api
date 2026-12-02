@@ -11,5 +11,7 @@
   "description": "Character Ascension material.\n\"A pilgrimage for a wish; a battle to earn a name...\nBurnt to cinders for a dream.\"",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "boss-drops/agnidus-agate-chunk.webp"
+  }
 }

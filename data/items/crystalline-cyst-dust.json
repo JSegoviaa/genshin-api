@@ -11,5 +11,7 @@
   "description": "A huge lump of spore powder collected from a structurally complete spore cyst. Put it in an appropriate environment, and the area might be filled with a thriving aggregation of Floating Fungi later...",
   "releaseVersion": "2.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/crystalline-cyst-dust.webp"
+  }
 }

@@ -11,5 +11,7 @@
   "description": "An accretion formed by powerful Volkodlak.\nAn accretion that has fully fused with an organ or bone. One could even say it's a newly grown bone or organ at the nodes of the Volkodlak's power circulation. Only long-lived Volkodlaks who have ceaselessly honed their strength can form such growths within their bodies.",
   "releaseVersion": "7.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/accreted-growth.webp"
+  }
 }

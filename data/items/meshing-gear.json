@@ -11,5 +11,7 @@
   "description": "Clockwork meka's gear.\nIt is a crucial part of the meka's transmission structure. The whole system will malfunction if this gear is absent.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/meshing-gear.webp"
+  }
 }

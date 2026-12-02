@@ -11,5 +11,7 @@
   "description": "A new lifeform that arose from the dispersed Tainted Hydro Phantasm.\nIt is trapped inside a bottle.\nThe life contained within the waters is formless, and formless life is born of water and gains water's shape.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/newborn-tainted-hydro-phantasm.webp"
+  }
 }

@@ -11,5 +11,7 @@
   "description": "Fragile branches from deep within the earth. Even after years of aging, from beneath it's mottled surface you can see that its power is not yet entirely lost.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/dead-ley-line-branch.webp"
+  }
 }

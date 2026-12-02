@@ -11,5 +11,7 @@
   "description": "A rare bundle of Mist Grass that gives off a faint glow. Those who carry it invite both the Cicins and misfortune.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/mist-grass-wick.webp"
+  }
 }

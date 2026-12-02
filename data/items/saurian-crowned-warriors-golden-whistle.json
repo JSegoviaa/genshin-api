@@ -11,5 +11,7 @@
   "description": "Among Natlan's tribes, this is the symbol of a mighty, Saurian-Crowned warrior.\nA golden whistle that is bestowed only upon those who have won great honor for the tribe and shown valor of the highest order. Its symbolic significance now outweighs its practical use, for a Saurian-Crowned warrior is able to handle most crises alone.",
   "releaseVersion": "5.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/saurian-crowned-warriors-golden-whistle.webp"
+  }
 }

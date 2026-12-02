@@ -11,5 +11,7 @@
   "description": "The remains of a fisher from beyond this world, left after its body dissolved.\nA core whose functions have fully shut down, and its structure resembles no organ of any creature found on this earth.",
   "releaseVersion": "Luna IV",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/aberrant-core-of-the-deep-shadow.webp"
+  }
 }

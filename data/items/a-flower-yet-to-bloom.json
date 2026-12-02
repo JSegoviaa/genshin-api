@@ -11,5 +11,7 @@
   "description": "A wild flower that a Hilichurl Rogue treasured. It was plucked before it could bloom.\nThe hilichurl takes nothing with it in its sojourn across the wilderness save this flower.",
   "releaseVersion": "3.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/a-flower-yet-to-bloom.webp"
+  }
 }

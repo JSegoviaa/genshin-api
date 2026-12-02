@@ -11,5 +11,7 @@
   "description": "Character Ascension material.\n\"My ideals have no stains.\nI must correct you. People here bear no sins in the eyes of the gods...\"",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "boss-drops/varunada-lazurite-chunk.webp"
+  }
 }

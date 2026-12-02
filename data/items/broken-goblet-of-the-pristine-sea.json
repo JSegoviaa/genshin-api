@@ -15,5 +15,7 @@
     "saturday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/broken-goblet-of-the-pristine-sea.webp"
+  }
 }

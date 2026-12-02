@@ -11,5 +11,7 @@
   "description": "A stone hilt obtained from an ancient statue.\nOnly the recentness of its separation from its owner may explain the as-yet unextinguished flame within.",
   "releaseVersion": "4.6",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/still-smoldering-hilt.webp"
+  }
 }

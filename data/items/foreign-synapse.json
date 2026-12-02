@@ -11,5 +11,7 @@
   "description": "A shard left by Breacher Primus.\nThis strange life form originates in Elynas and inhabits the area.",
   "releaseVersion": "4.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/foreign-synapse.webp"
+  }
 }

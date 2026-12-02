@@ -11,5 +11,7 @@
   "description": "A warrant issued to members of the Fatui Oprichniki.\nAdorned by a frost-colored crystal — a symbol of glory. One wonders what deeds its bearer must have performed to prove their loyalty and worth.",
   "releaseVersion": "Luna I",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/frost-etched-warrant.webp"
+  }
 }

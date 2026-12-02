@@ -11,5 +11,7 @@
   "description": "The symbol of a Natlan tribal warrior.\nA metal whistle that is given to individuals who have been officially recognized as tribal warriors. It is used to communicate and alert others to danger by those that patrol the tribe's vicinity. This is a duty that falls upon the warriors of the tribe.",
   "releaseVersion": "5.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/warriors-metal-whistle.webp"
+  }
 }

@@ -11,5 +11,7 @@
   "description": "The internal core harvested from aberrant man-made monsters.\nThis is the most fundamental core grown within a man-made monster. Yet, simple as it may be, it contains the primordial design for the growth of all man-made creations.",
   "releaseVersion": "7.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/chimeric-core.webp"
+  }
 }

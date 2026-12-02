@@ -11,5 +11,7 @@
   "description": "A chunk found in the mists of the Wild Hunt.\nLike a snowflake forming from the air, it was created by the manifestation and solidification of dark power from another world.",
   "releaseVersion": "Luna I",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/mistshroud-manifestation.webp"
+  }
 }

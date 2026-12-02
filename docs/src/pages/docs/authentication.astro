@@ -47,7 +47,7 @@ const revokeResponse = JSON.stringify(
       <input name="name" maxlength="100" placeholder="Name (optional), e.g. My app" aria-label="Key name" />
       <button type="button" class="btn btn-primary" data-action="create" disabled>Generate key</button>
     </div>
-    <div class="turnstile"></div>
+    {TURNSTILE_SITE_KEY && <div class="turnstile"></div>}
     <div class="current" hidden>
       <span class="label">Your key</span>
       <code class="value"></code>
@@ -115,12 +115,13 @@ const revokeResponse = JSON.stringify(
     const button = (action: string) =>
       box.querySelector<HTMLButtonElement>(`[data-action=${action}]`)!;
     const createButton = button("create");
+    const sitekey = box.dataset.sitekey;
     let token: string | null = null;
     let resetChallenge = () => {};
 
     const setToken = (value: string | null) => {
       token = value;
-      createButton.disabled = !token;
+      createButton.disabled = Boolean(sitekey) && !token;
     };
 
     const show = (text: string) => {
@@ -142,17 +143,17 @@ const revokeResponse = JSON.stringify(
     };
 
     createButton.addEventListener("click", async () => {
-      if (!token) return;
+      if (sitekey && !token) return;
       show("");
-      const turnstileToken = token;
+      const turnstileToken = token ?? undefined;
       setToken(null);
       resetChallenge();
       try {
-        const name = nameInput.value.trim();
+        const name = nameInput.value.trim() || undefined;
         const body = await call({
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(name ? { name, turnstileToken } : { turnstileToken }),
+          body: JSON.stringify({ name, turnstileToken }),
         });
         localStorage.setItem(STORAGE_KEY, body.key);
         nameInput.value = "";
@@ -185,10 +186,15 @@ const revokeResponse = JSON.stringify(
 
     render();
 
+    if (!sitekey) {
+      setToken(null);
+      return;
+    }
+
     loadTurnstile()
       .then((turnstile) => {
         const widgetId = turnstile.render(box.querySelector<HTMLElement>(".turnstile")!, {
-          sitekey: box.dataset.sitekey!,
+          sitekey,
           theme: "dark",
           callback: (value) => setToken(value),
           "expired-callback": () => setToken(null),

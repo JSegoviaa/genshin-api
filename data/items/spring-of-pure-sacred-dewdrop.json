@@ -15,5 +15,7 @@
     "friday",
     "sunday"
   ],
-  "images": {}
+  "images": {
+    "icon": "domains-of-forgery/spring-of-pure-sacred-dewdrop.webp"
+  }
 }

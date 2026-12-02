@@ -11,5 +11,7 @@
   "description": "A tooth that fell from a Natlan Saurian.\nIt looks like it belonged to a juvenile creature. If there was a way to determine the age of its previous owner, perhaps it would show that they had not yet roamed the world for long.",
   "releaseVersion": "5.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/juvenile-fang.webp"
+  }
 }

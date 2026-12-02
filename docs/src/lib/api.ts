@@ -21,7 +21,7 @@ const missing = (name: string) =>
   );
 
 if (!PUBLIC_API_URL) missing("PUBLIC_API_URL");
-if (!PUBLIC_TURNSTILE_SITE_KEY) missing("PUBLIC_TURNSTILE_SITE_KEY");
+if (!DEV && !PUBLIC_TURNSTILE_SITE_KEY) missing("PUBLIC_TURNSTILE_SITE_KEY");
 
 export const TURNSTILE_SITE_KEY = PUBLIC_TURNSTILE_SITE_KEY ?? "";
 export const IS_LOCAL = DEV;

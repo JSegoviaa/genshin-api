@@ -11,5 +11,7 @@
   "description": "An energy core that allows the Specters to float.\nThese elemental life-forms have strange behavioral patterns and will periodically surge in number before disappearing.",
   "releaseVersion": "2.1",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/spectral-heart.webp"
+  }
 }

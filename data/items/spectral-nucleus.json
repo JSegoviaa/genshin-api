@@ -11,5 +11,7 @@
   "description": "A complete energy core that can sometimes be found after defeating Specters.\nThere is a debate among those who just have to divide the world into winners and losers: what floats better — a Specter or an Anemo Slime?",
   "releaseVersion": "2.1",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/spectral-nucleus.webp"
+  }
 }

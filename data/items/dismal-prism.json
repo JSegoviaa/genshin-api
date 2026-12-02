@@ -11,5 +11,7 @@
   "description": "This was once a prism that could polarize light, but has grown dull through the passing of years.",
   "releaseVersion": "2.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/dismal-prism.webp"
+  }
 }

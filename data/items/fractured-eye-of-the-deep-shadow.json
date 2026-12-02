@@ -11,5 +11,7 @@
   "description": "The remains of a fisher beyond this world, left after its body dissolved.\nOnce its shell cracked, the malice housed within faded away as well.",
   "releaseVersion": "Luna IV",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/fractured-eye-of-the-deep-shadow.webp"
+  }
 }

@@ -11,5 +11,7 @@
   "description": "The remains of a fisher from beyond this world, left after its body dissolved.\nA birdlike, hook-shaped beak used by predators from beyond this world to store the biomass they seize.",
   "releaseVersion": "Luna IV",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/hooked-beak-of-the-deep-shadow.webp"
+  }
 }

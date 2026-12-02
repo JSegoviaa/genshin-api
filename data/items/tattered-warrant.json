@@ -11,5 +11,7 @@
   "description": "A warrant issued to members of the Fatui Oprichniki.\nOne wonders what resolve drove its bearer to sign up.",
   "releaseVersion": "Luna I",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "general-enemy-drops/tattered-warrant.webp"
+  }
 }

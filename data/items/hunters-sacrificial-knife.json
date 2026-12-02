@@ -11,5 +11,7 @@
   "description": "A sharp alloy weapon. Though its owner has been lost, it still reflects a disturbingly cold light.",
   "releaseVersion": "1.0",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/hunters-sacrificial-knife.webp"
+  }
 }

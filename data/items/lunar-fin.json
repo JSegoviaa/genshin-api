@@ -11,5 +11,7 @@
   "description": "A fin taken from a defeated Xuanwen Beast's back.\nThe soft, moonlight-esque glow on the fin gives off a sense of serenity.",
   "releaseVersion": "4.4",
   "days": [],
-  "images": {}
+  "images": {
+    "icon": "elite-enemy-drops/lunar-fin.webp"
+  }
 }
