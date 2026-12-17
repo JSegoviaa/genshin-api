@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/weapons.json",
+  "id": 256,
+  "slug": "moonweavers-dawn",
+  "name": "Moonweaver's Dawn",
+  "rarity": 4,
+  "weaponType": "sword",
+  "secondaryStat": "atk",
+  "series": [
+    "Frostmoon Scion Series"
+  ],
+  "materials": {
+    "ascension": [
+      "sundered-glory-of-the-far-north-scions",
+      "unyielding-delusion-of-the-far-north-scions",
+      "oblation-of-the-far-north-scions",
+      "aureate-radiance-of-the-far-north-scions"
+    ],
+    "elite": [
+      "lightless-bone",
+      "glowing-remains",
+      "radiant-exoskeleton"
+    ],
+    "common": [
+      "broken-drive-shaft",
+      "reinforced-drive-shaft",
+      "precision-drive-shaft"
+    ]
+  },
+  "releaseVersion": "Luna I",
+  "images": {
+    "icon": "weapons/moonweavers-dawn/icon.webp",
+    "awakenedIcon": "weapons/moonweavers-dawn/awakened-icon.webp"
+  }
+}
