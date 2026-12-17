@@ -31,6 +31,7 @@ const { path } = Astro.props;
       aria-label="API key"
     />
     <a href="/docs/authentication/#get-a-key">Get a key</a>
+    <button type="button" class="btn btn-ghost curl">Copy cURL</button>
   </div>
   <div class="result" hidden>
     <div class="meta"><span class="status"></span><span class="time"></span></div>
@@ -54,6 +55,15 @@ const { path } = Astro.props;
 
   const STORAGE_KEY = "genshin-api-key";
 
+  const toCurl = (url: string, key: string) => {
+    const safeUrl = new URL(url).href.replace(
+      /[$`"\\!]/g,
+      (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`,
+    );
+    const safeKey = (key || "YOUR_API_KEY").replace(/[$`"\\]/g, "\\$&");
+    return `curl -H "X-API-Key: ${safeKey}" "${safeUrl}"`;
+  };
+
   document.querySelectorAll<HTMLFormElement>("form.try").forEach((form) => {
     const input = form.querySelector<HTMLInputElement>("input[name=path]")!;
     const keyInput = form.querySelector<HTMLInputElement>("input[name=key]")!;
@@ -67,10 +77,29 @@ const { path } = Astro.props;
     const status = form.querySelector<HTMLElement>(".status")!;
     const time = form.querySelector<HTMLElement>(".time")!;
     const code = form.querySelector("code")!;
+    const curlButton = form.querySelector<HTMLButtonElement>(".curl")!;
+
+    const requestUrl = () =>
+      `${form.dataset.api}${input.value.startsWith("/") ? "" : "/"}${input.value}`;
+
+    let resetLabel = 0;
+    curlButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(
+          toCurl(requestUrl(), keyInput.value.trim()),
+        );
+        curlButton.textContent = "Copied";
+      } catch {
+        curlButton.textContent = "Copy failed";
+      }
+      clearTimeout(resetLabel);
+      resetLabel = window.setTimeout(() => {
+        curlButton.textContent = "Copy cURL";
+      }, 1600);
+    });
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      const path = input.value.startsWith("/") ? input.value : `/${input.value}`;
       result.hidden = false;
       status.className = "status";
       status.textContent = "Loading…";
@@ -79,7 +108,7 @@ const { path } = Astro.props;
       const started = performance.now();
       try {
         const key = keyInput.value.trim();
-        const res = await fetch(`${form.dataset.api}${path}`, {
+        const res = await fetch(requestUrl(), {
           cache: "no-store",
           headers: key ? { "X-API-Key": key } : {},
         });
@@ -149,6 +178,11 @@ const { path } = Astro.props;
   .btn {
     padding: 0.5em 1.3em;
   }
+  .curl {
+    min-width: 8.5em;
+    justify-content: center;
+    white-space: nowrap;
+  }
   .key {
     margin-top: 0.6rem;
   }
@@ -199,6 +233,12 @@ const { path } = Astro.props;
   @media (max-width: 640px) {
     .host {
       display: none;
+    }
+    .key {
+      flex-wrap: wrap;
+    }
+    .curl {
+      flex-basis: 100%;
     }
   }
 </style>
