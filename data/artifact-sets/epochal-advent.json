@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/artifact-sets.json",
+  "id": 66,
+  "slug": "epochal-advent",
+  "name": "Epochal Advent",
+  "rarities": [
+    4,
+    5
+  ],
+  "releaseVersion": "7.3",
+  "images": {
+    "icon": "artifacts/blossom-of-grace/icon.webp"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../schemas/enemies.json",
+  "id": 370,
+  "slug": "chimeric-shellspinner",
+  "name": "Chimeric Shellspinner",
+  "type": "normal-bosses",
+  "family": "mystical-beasts",
+  "group": "aberrant-chimeric-monsters",
+  "region": "snezhnaya",
+  "elements": [
+    "cryo",
+    "pyro"
+  ],
+  "releaseVersion": "7.3",
+  "resistances": [
+    {
+      "stat": "physical-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "pyro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "hydro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "electro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "cryo-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "dendro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "anemo-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "geo-res",
+      "value": 10,
+      "immune": false
+    }
+  ],
+  "drops": {
+    "items": [
+      "agnidus-agate-sliver",
+      "agnidus-agate-fragment",
+      "agnidus-agate-chunk",
+      "agnidus-agate-gemstone",
+      "shivada-jade-sliver",
+      "shivada-jade-fragment",
+      "shivada-jade-chunk",
+      "shivada-jade-gemstone",
+      "damaged-flint"
+    ],
+    "artifactSets": [
+      "berserker",
+      "gladiators-finale",
+      "lucky-dog",
+      "prayers-to-springtime",
+      "the-exile",
+      "wanderers-troupe"
+    ]
+  },
+  "description": "An aberrant chimeric monster, a product of bio-alchemy abandoned in the coastal waters.\nThe sole survivor of its forsaken kind, it escaped death by sheer chance. Ever since, it has harbored nothing but a deep-seated hatred for the land-dwellers who created it.",
+  "images": {
+    "icon": "enemies/chimeric-shellspinner/icon.webp"
+  }
+}

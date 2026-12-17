@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/items.json",
+  "id": 513,
+  "slug": "effulgent-illusions-essence",
+  "name": "Effulgent Illusion's Essence",
+  "type": "character-level-up-materials",
+  "source": "weekly-boss-drops",
+  "group": "matrix-of-eternally-transcendent-algorithms-materials",
+  "region": null,
+  "rarity": 5,
+  "description": "The essence that emerged from the core of the Matrix of Eternally Transcendent Algorithms after it was subdued.\nThe essence of illusion is both past and future, both the fading memories of countless millennia and the designs that lead to the end of the world. For it understands that the small realm cradled in that cold embrace has now become more important than the entire universe.",
+  "releaseVersion": "7.3",
+  "days": [],
+  "images": {
+    "icon": "weekly-boss-drops/effulgent-illusions-essence.webp"
+  }
+}

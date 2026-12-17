@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schemas/characters.json",
+  "id": 125,
+  "slug": "anastasya",
+  "name": "Anastasya",
+  "rarity": 5,
+  "element": "cryo",
+  "weaponType": "bow",
+  "region": "snezhnaya",
+  "gender": "female",
+  "bodyType": "tall",
+  "birthday": "12-22",
+  "releaseDate": "2026-12-16",
+  "releaseVersion": "7.3",
+  "ascensionStat": "crit-dmg",
+  "materials": {
+    "boss": "shattered-stability-anchor",
+    "weeklyBoss": "effulgent-illusions-crown",
+    "localSpecialty": "fairy-wormwood",
+    "talent": [
+      "teachings-of-charity",
+      "guide-to-charity",
+      "philosophies-of-charity"
+    ],
+    "common": [
+      "chimeric-core",
+      "symbiotic-chimeric-nucleus",
+      "prime-chimeric-nexus"
+    ]
+  },
+  "constellations": [
+    {
+      "id": 137,
+      "slug": "autocratrix-anastasis",
+      "name": "Autocratrix Anastasis",
+      "meaning": "Autocratess of Resurrection",
+      "releaseVersion": "7.3",
+      "images": {},
+      "levels": [
+        {
+          "level": 1,
+          "name": "To Years Past, To Hearts Still Alight",
+          "description": "The Ascension Passive The Radiant Reign of Night is enhanced: Accolades also increase the ATK of Cryo characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60. Additionally, when a character is Sealed, the equal division of Accolades will not cause the sharing characters' Accolades to be dispelled. When Anastasya is Sealed, the Accolades split equally between each of the other characters will provide 300% of their original bonuses.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c1.webp"
+          }
+        },
+        {
+          "level": 2,
+          "name": "To Winter, All Who Taste Its Bite",
+          "description": "After Anastasya uses her Elemental Skill, Polestar's Divine Judgment, the following effects apply based on her current Blessing: Love: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s; Honor: DMG dealt by Anastasya's Normal Attacks, Elemental Burst The Evernight Yields to Dawn, and special Unsealing Elemental Skill Palestar Edict: Doom is increased to 130% of the original for 15s. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is Elevated by 5%.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c2.webp"
+          }
+        },
+        {
+          "level": 3,
+          "name": "To White Nights, Set Our Grief Afire",
+          "description": "Increases the Level of the Elemental Burst To the New World by 3. Maximum upgrade level is 15.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c3.webp"
+          }
+        },
+        {
+          "level": 4,
+          "name": "To Tyrants, Sing The Rebel's Choir",
+          "description": "Enhances Accolades, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c4.webp"
+          }
+        },
+        {
+          "level": 5,
+          "name": "March On, Till Rot's Last Ember Dies",
+          "description": "Increases the Level of Polestar's Divine Judgment by 3. Maximum upgrade level is 15.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c5.webp"
+          }
+        },
+        {
+          "level": 6,
+          "name": "Look Up, a Dawn Unstained Shall Rise",
+          "description": "After Anastasya uses her Elemental Skill, Polestar's Divine Judgment, the following effects apply based on her current Blessing: Love: The next time another character is switched onto the field, an effect equivalent to Palestar Edict: Triumph will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is Elevated by 10%; Honor: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of Palestar Edict: Doom will be triggered, dealing 250% of its original DMG. If the other party members are not Sealed, Anastasya is considered to possess the Accolades of all party members for this attack. The above effects are removed when other party members' Sealed status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is Elevated by 20%. The above effects last for 30s and can be triggered once every 15s.",
+          "images": {
+            "icon": "characters/anastasya/constellations/autocratrix-anastasis/c6.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "characters/anastasya/icon.webp",
+    "card": "characters/anastasya/card.webp",
+    "inGame": "characters/anastasya/in-game.webp",
+    "wish": "characters/anastasya/wish.webp",
+    "multiWish": "characters/anastasya/multi-wish.webp",
+    "partyIcon": "characters/anastasya/party-icon.webp"
+  }
+}

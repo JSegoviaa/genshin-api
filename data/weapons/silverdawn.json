@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/weapons.json",
+  "id": 254,
+  "slug": "silverdawn",
+  "name": "Silverdawn",
+  "rarity": 5,
+  "weaponType": "bow",
+  "secondaryStat": "crit-dmg",
+  "series": [],
+  "materials": {
+    "ascension": [
+      "the-frost-emperors-revival",
+      "the-frost-emperors-ceremony",
+      "the-frost-emperors-lament",
+      "the-frost-emperors-farewell"
+    ],
+    "elite": [
+      "snowborn-heartshard",
+      "snowborn-mirrorheart",
+      "snowborn-heart-of-ignorance"
+    ],
+    "common": [
+      "ethereal-glimmershard",
+      "ethereal-crystal",
+      "ethereal-crystalscale-stone"
+    ]
+  },
+  "releaseVersion": "7.3",
+  "images": {
+    "icon": "weapons/silverdawn/icon.webp",
+    "awakenedIcon": "weapons/silverdawn/awakened-icon.webp"
+  }
+}

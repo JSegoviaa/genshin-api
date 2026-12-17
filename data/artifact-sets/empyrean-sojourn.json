@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/artifact-sets.json",
+  "id": 65,
+  "slug": "empyrean-sojourn",
+  "name": "Empyrean Sojourn",
+  "rarities": [
+    4,
+    5
+  ],
+  "releaseVersion": "7.3",
+  "images": {
+    "icon": "artifacts/blossom-of-the-ephemeral-dawn/icon.webp"
+  }
+}

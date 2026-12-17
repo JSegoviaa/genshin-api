@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/weapons.json",
+  "id": 255,
+  "slug": "torrents-of-spring",
+  "name": "Torrents of Spring",
+  "rarity": 5,
+  "weaponType": "claymore",
+  "secondaryStat": "atk",
+  "series": [],
+  "materials": {
+    "ascension": [
+      "rise-of-the-pale-star-army",
+      "muster-of-the-pale-star-army",
+      "clarion-of-the-pale-star-army",
+      "triumph-of-the-pale-star-army"
+    ],
+    "elite": [
+      "accreted-fragment",
+      "accreted-mass",
+      "accreted-growth"
+    ],
+    "common": [
+      "chimeric-core",
+      "symbiotic-chimeric-nucleus",
+      "prime-chimeric-nexus"
+    ]
+  },
+  "releaseVersion": "7.3",
+  "images": {
+    "icon": "weapons/torrents-of-spring/icon.webp",
+    "awakenedIcon": "weapons/torrents-of-spring/awakened-icon.webp"
+  }
+}

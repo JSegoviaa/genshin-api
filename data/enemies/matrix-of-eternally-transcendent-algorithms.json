@@ -1,0 +1,78 @@
+{
+  "$schema": "../../schemas/enemies.json",
+  "id": 371,
+  "slug": "matrix-of-eternally-transcendent-algorithms",
+  "name": "Matrix of Eternally Transcendent Algorithms",
+  "type": "weekly-bosses",
+  "family": "enemies-of-note",
+  "group": null,
+  "region": null,
+  "elements": [
+    "physical"
+  ],
+  "releaseVersion": "7.3",
+  "resistances": [
+    {
+      "stat": "physical-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "pyro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "hydro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "electro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "cryo-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "dendro-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "anemo-res",
+      "value": 10,
+      "immune": false
+    },
+    {
+      "stat": "geo-res",
+      "value": 10,
+      "immune": false
+    }
+  ],
+  "drops": {
+    "items": [
+      "shivada-jade-sliver",
+      "shivada-jade-fragment",
+      "shivada-jade-chunk",
+      "shivada-jade-gemstone",
+      "effulgent-illusions-armor",
+      "effulgent-illusions-crown",
+      "effulgent-illusions-essence"
+    ],
+    "artifactSets": [
+      "berserker",
+      "gladiators-finale",
+      "instructor",
+      "the-exile",
+      "wanderers-troupe"
+    ]
+  },
+  "description": "An illusion born of light-suffused thought.",
+  "images": {
+    "icon": "enemies/matrix-of-eternally-transcendent-algorithms/icon.webp"
+  }
+}

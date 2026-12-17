@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schemas/characters.json",
+  "id": 126,
+  "slug": "danica",
+  "name": "Danica",
+  "rarity": 5,
+  "element": "electro",
+  "weaponType": "claymore",
+  "region": "snezhnaya",
+  "gender": "female",
+  "bodyType": "tall",
+  "birthday": "04-09",
+  "releaseDate": "2026-12-16",
+  "releaseVersion": "7.3",
+  "ascensionStat": "atk",
+  "materials": {
+    "boss": "damaged-flint",
+    "weeklyBoss": "twisted-withered-branch",
+    "localSpecialty": "flockingweed",
+    "talent": [
+      "teachings-of-glory",
+      "guide-to-glory",
+      "philosophies-of-glory"
+    ],
+    "common": [
+      "ethereal-glimmershard",
+      "ethereal-crystal",
+      "ethereal-crystalscale-stone"
+    ]
+  },
+  "constellations": [
+    {
+      "id": 138,
+      "slug": "orcinus-orca",
+      "name": "Orcinus Orca",
+      "meaning": "Orca",
+      "releaseVersion": "7.3",
+      "images": {},
+      "levels": [
+        {
+          "level": 1,
+          "name": "Service in the Frozen Palace",
+          "description": "Danica regenerates 20 Elemental Energy when she uses the special Elemental Skill Will to Purge or Will to Protect. This effect can be triggered once every 14s. Additionally, using the Elemental Burst Rite to Cleanse the World increases the enhancements for Maid: Cleaner form by 120% and the enhancements for Maid: Royal Guard form by 100%.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c1.webp"
+          }
+        },
+        {
+          "level": 2,
+          "name": "Stillness Amid Searing Sands",
+          "description": "Danica can immediately use the special Elemental Skill Will to Protect when she enters combat. Danica gains Cleansing Edict for 6s after using her special Elemental Skill in this way. For the duration, she can hold the Normal Attack button to use the special Elemental Skill Will to Purge, dealing 150% of its original DMG and switching to Maid: Cleaner form. Cleansing Edict is removed when Danica leaves the field. The above effects will not be triggered again while Storm Anchor is active. Danica also grants 10 stacks of Raise a Chorus to all nearby party members when she summons Storm Anchor. Characters with this effect consume 1 stack of Raise a Chorus when dealing Stellar-Conduct reaction DMG, increasing that DMG by an amount equal to 80% of Danica's ATK. Additionally, Danica can consume up to 2 stacks of Raise a Chorus when she deals Stellar-Conduct reaction DMG in Maid: Cleaner form, increasing that DMG by an amount equal to 500% of her ATK. Resetting Storm Anchor's duration or using the special Elemental Skill Will to Purge by holding the Normal Attack button resets the number of Raise a Chorus stacks held by all nearby party members.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c2.webp"
+          }
+        },
+        {
+          "level": 3,
+          "name": "Shadow in a Forest of Blades",
+          "description": "Increases the Level of Rite to Cleanse the World by 3. Maximum upgrade level is 15.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c3.webp"
+          }
+        },
+        {
+          "level": 4,
+          "name": "Shield in the Bitter Cold",
+          "description": "Other nearby party members regenerate 3 Elemental Energy when the active character protected by Royal Aegis deals Stellar-Conduct reaction DMG to an opponent. This effect can be triggered once every 3.5s. Danica also creates a Royal Aegis when she enters Maid: Cleaner form. This shield lasts until she leaves this form or leaves the field.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c4.webp"
+          }
+        },
+        {
+          "level": 5,
+          "name": "Mediation Amid Discord",
+          "description": "Increases the Level of Scouring Anchor by 3. Maximum upgrade level is 15.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c5.webp"
+          }
+        },
+        {
+          "level": 6,
+          "name": "The Star That Wakes Ere Dawn Breaks",
+          "description": "Nearby party members' Stellar-Conduct reaction DMG is elevated by 15% while the Storm Anchor is present. Additionally, Danica's Attendant Forms gain the following enhancements: Maid: Royal Guard form: Increases the Stellar-Conduct reaction DMG dealt by the active party member by 10% for every 1000 ATK Danica has, up to a maximum increase of 40%; Maid: Cleaner form: Danica's special Elemental Skill Will to Purge gains 2.5% CRIT Rate and 25% CRIT DMG for every 500 ATK she has. These bonuses are capped at 10% CRIT Rate and 100% CRIT DMG. These form-specific enhancements last until Danica leaves the corresponding Attendant Form.",
+          "images": {
+            "icon": "characters/danica/constellations/orcinus-orca/c6.webp"
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "characters/danica/icon.webp",
+    "card": "characters/danica/card.webp",
+    "inGame": "characters/danica/in-game.webp",
+    "wish": "characters/danica/wish.webp",
+    "multiWish": "characters/danica/multi-wish.webp",
+    "partyIcon": "characters/danica/party-icon.webp"
+  }
+}

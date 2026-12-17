@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/weapons.json",
+  "id": 253,
+  "slug": "blazing-lionfang",
+  "name": "Blazing Lionfang",
+  "rarity": 4,
+  "weaponType": "claymore",
+  "secondaryStat": "energy-recharge",
+  "series": [],
+  "materials": {
+    "ascension": [
+      "blazing-sacrificial-hearts-terror",
+      "blazing-sacrificial-hearts-hesitance",
+      "blazing-sacrificial-hearts-resolve",
+      "blazing-sacrificial-hearts-splendor"
+    ],
+    "elite": [
+      "snowborn-heartshard",
+      "snowborn-mirrorheart",
+      "snowborn-heart-of-ignorance"
+    ],
+    "common": [
+      "chimeric-core",
+      "symbiotic-chimeric-nucleus",
+      "prime-chimeric-nexus"
+    ]
+  },
+  "releaseVersion": "7.3",
+  "images": {
+    "icon": "weapons/blazing-lionfang/icon.webp"
+  }
+}

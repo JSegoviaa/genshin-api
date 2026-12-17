@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/items.json",
+  "id": 511,
+  "slug": "effulgent-illusions-armor",
+  "name": "Effulgent Illusion's Armor",
+  "type": "character-level-up-materials",
+  "source": "weekly-boss-drops",
+  "group": "matrix-of-eternally-transcendent-algorithms-materials",
+  "region": null,
+  "rarity": 5,
+  "description": "Armor that fell from the body of the Matrix of Eternally Transcendent Algorithms after it was subdued.\nThe armor of illusion is both a wall and a prison, the armor of righteousness and the cloak of vengeance. For it repays each according to their deeds, so that from the setting of the sun, the name of the king of the heavens shall be feared, and from the rising of the sun, the glory of heaven's supreme truth shall be revered.",
+  "releaseVersion": "7.3",
+  "days": [],
+  "images": {
+    "icon": "weekly-boss-drops/effulgent-illusions-armor.webp"
+  }
+}

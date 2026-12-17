@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/domains.json",
+  "id": 194,
+  "slug": "wandering-tide-of-the-loneborn",
+  "name": "Wandering Tide of the Loneborn",
+  "type": "trounce-domains",
+  "region": "snezhnaya",
+  "area": "Everfrozen Earth",
+  "description": "The false heavens, revered as eternal for generations beyond count, have at last been torn asunder. And the great artificer who claimed he would endure for all time has once more fallen into a blind slumber.\nYet that lone glimmer of boundless light has not faded. It burns on, awaiting the day the vacant throne welcomes its true sovereign, and its radiance shines upon the prison of this shadowed world.",
+  "recommendedElements": [
+    "cryo",
+    "anemo"
+  ],
+  "tiers": [
+    {
+      "requiredAdventureRank": 35,
+      "recommendedLevel": 60
+    },
+    {
+      "requiredAdventureRank": 40,
+      "recommendedLevel": 70
+    },
+    {
+      "requiredAdventureRank": 45,
+      "recommendedLevel": 80
+    },
+    {
+      "requiredAdventureRank": 50,
+      "recommendedLevel": 90
+    }
+  ],
+  "rewards": {
+    "items": [
+      "shivada-jade-sliver",
+      "shivada-jade-fragment",
+      "shivada-jade-chunk",
+      "shivada-jade-gemstone",
+      "effulgent-illusions-armor",
+      "effulgent-illusions-crown",
+      "effulgent-illusions-essence"
+    ],
+    "artifactSets": [
+      "berserker",
+      "gladiators-finale",
+      "instructor",
+      "the-exile",
+      "wanderers-troupe"
+    ]
+  },
+  "enemies": [
+    "matrix-of-eternally-transcendent-algorithms"
+  ],
+  "releaseVersion": "7.3",
+  "images": {}
+}

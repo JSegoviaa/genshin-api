@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schemas/versions.json",
+  "id": 55,
+  "slug": "7-3",
+  "name": "7.3",
+  "title": "The World She Loves",
+  "releaseDate": "2026-12-16"
+}

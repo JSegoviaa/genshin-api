@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/domains.json",
+  "id": 193,
+  "slug": "shadow-tarnished-scars",
+  "name": "Shadow-Tarnished Scars",
+  "type": "domains-of-blessing",
+  "region": "snezhnaya",
+  "area": "Novokitezhgrad",
+  "description": "In the years before unforgivable folly had plunged every dream into darkness, the pure and untainted still spoke of, believed in, and dreamed of a happier tomorrow, one without sorrow, tears, or pain.\nBut happiness has no tomorrow. It has neither past nor future. In the end, the weak soul who had once carried that dream in their heart turned their back on the great ideal they had sworn to shoulder together, and alone tasted the bitter fruit of regret.",
+  "recommendedElements": [
+    "cryo",
+    "electro",
+    "anemo"
+  ],
+  "tiers": [
+    {
+      "requiredAdventureRank": 30,
+      "recommendedLevel": 59
+    },
+    {
+      "requiredAdventureRank": 35,
+      "recommendedLevel": 69
+    },
+    {
+      "requiredAdventureRank": 40,
+      "recommendedLevel": 80
+    },
+    {
+      "requiredAdventureRank": 45,
+      "recommendedLevel": 90
+    }
+  ],
+  "rewards": {
+    "items": [],
+    "artifactSets": [
+      "berserker",
+      "empyrean-sojourn",
+      "epochal-advent",
+      "martial-artist"
+    ]
+  },
+  "enemies": [],
+  "releaseVersion": "7.3",
+  "images": {}
+}

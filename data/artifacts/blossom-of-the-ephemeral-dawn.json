@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/artifacts.json",
+  "id": 302,
+  "slug": "blossom-of-the-ephemeral-dawn",
+  "name": "Blossom of the Ephemeral Dawn",
+  "set": "empyrean-sojourn",
+  "type": "flower-of-life",
+  "description": "A delicate flower carved from jade, once gifted by a certain musician to a dear friend as a keepsake.",
+  "lore": "At first, it was nothing more than an ordinary wildflower, growing in the desolate valleys and among the perilous cliffs.\nIt had neither the rich fragrance of a Glaze Lily nor the delicate beauty and charm of a Silk Flower.\nYet the adeptus, who delighted in tending to flowers and plants, had transplanted it into her teapot realm and cared for it over thousands of years.\n\nIn even older tales, there was a time when the adeptus within that realm knew little of music, too.\nA spirit beast roaming the mountains crossed paths with a traveler passing through a mountain ravine.\nTheir clash shattered the rocks upon the cliffside, yet in the midst of their struggle, the beast turned aside, shielding an inconspicuous wildflower behind it from the falling stones.\n\n\"The mountains are harsh and bitterly cold. For this little flower to break through the frozen earth and struggle for even a sliver of life is no small feat.\"\n\"You were willing to leave yourself open to protect it. You're far more softhearted than the mountain folk's tales would have us believe.\"\n\nThe stubborn beast, having lost the upper hand, turned its head away and grumbled that its paw had merely slipped by accident.\nHow could it ever admit that it had taken a blow for such an unremarkable flower simply because its heart had softened for a moment?\nBut later, as the light of a spring dawn melted the lingering snow beside the cliff, the white flower bloomed in answer.\nThe little flower, once touched by dust and dew, was eventually uprooted by her and carried with her out of those desolate mountains.",
+  "images": {
+    "icon": "artifacts/blossom-of-the-ephemeral-dawn/icon.webp"
+  }
+}

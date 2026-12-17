@@ -393,6 +393,21 @@ describe("detail", () => {
     );
   });
 
+  it("returns the content released in version 7.3", async () => {
+    const { status, body } = await get("/api/v1/versions/7.3");
+    expect(status).toBe(200);
+    const slugs = (key: string) => body[key].map((i: any) => i.slug);
+    expect(slugs("characters")).toEqual(["anastasya", "danica"]);
+    expect(slugs("weapons")).toEqual([
+      "blazing-lionfang",
+      "silverdawn",
+      "torrents-of-spring",
+    ]);
+    expect(slugs("artifactSets")).toEqual(["empyrean-sojourn", "epochal-advent"]);
+    expect(slugs("enemies")).toContain("chimeric-shellspinner");
+    expect(slugs("domains")).toContain("wandering-tide-of-the-loneborn");
+  });
+
   it("returns release version and local specialty as references", async () => {
     const { body } = await get("/api/v1/characters/hu-tao");
     expect(body.releaseVersion).toMatchObject({ slug: "1-3", name: "1.3" });
@@ -672,7 +687,7 @@ describe("detail", () => {
     const abyss = await get("/api/v1/enemy-groups?family=the-abyss&limit=100");
     expect(abyss.body.results.map((g: any) => g.slug)).toContain("abyss-mages");
     const weekly = await get("/api/v1/enemy-types/weekly-bosses");
-    expect(weekly.body.enemies).toHaveLength(14);
+    expect(weekly.body.enemies).toHaveLength(15);
     const version = await get("/api/v1/versions/1.0");
     expect(version.body.enemies.map((e: any) => e.slug)).toContain("hilichurl");
     expect(version.body.items.map((i: any) => i.slug)).toContain(
